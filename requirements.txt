@@ -1,0 +1,22 @@
+# Core dependencies
+PyPDF2>=3.0.0          # Basic PDF text extraction
+pdfplumber>=0.10.0     # Advanced PDF extraction with table support
+PyMuPDF>=1.23.0        # High-quality PDF rendering and extraction
+
+# Web interface dependencies (optional)
+flask>=2.3.0           # Web framework
+flask-cors>=4.0.0      # CORS support for API
+
+# Additional processing libraries (optional but recommended)
+numpy>=1.24.0          # Numerical operations
+pandas>=2.0.0          # Data manipulation for tables
+nltk>=3.8.0            # Natural language processing
+spacy>=3.6.0           # Advanced NLP (optional)
+
+# LaTeX processing (optional)
+pylatexenc>=2.10       # LaTeX to Unicode conversion
+sympy>=1.12            # Symbolic mathematics
+
+# Visualization (optional)
+matplotlib>=3.7.0      # Plotting mathematical figures
+plotly>=5.15.0         # Interactive plots
